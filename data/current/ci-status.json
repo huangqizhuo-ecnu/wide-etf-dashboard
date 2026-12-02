@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-02T19:17:53+00:00",
+  "checked_at": "2026-12-02T22:36:26+00:00",
   "outcome": "failure",
   "log_tail": [
-    "[2026-12-03 03:12:12] INFO 第 8/9 次尝试：补齐 2026-12-02 及之前的数据",
-    "[2026-12-03 03:12:33] INFO   stdout: 读取 2026-12-02 至 2026-12-02，共 1 个交易日",
-    "[2026-12-03 03:12:33] INFO   stderr: 更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-02: HTTP Error 403: Forbidden",
-    "[2026-12-03 03:12:33] WARN 第 8 次未成功：更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-02: HTTP Error 403: Forbidden",
-    "[2026-12-03 03:12:33] INFO 等待 300 秒后重试",
-    "[2026-12-03 03:17:33] INFO 第 9/9 次尝试：补齐 2026-12-02 及之前的数据",
-    "[2026-12-03 03:17:53] INFO   stdout: 读取 2026-12-02 至 2026-12-02，共 1 个交易日",
-    "[2026-12-03 03:17:53] INFO   stderr: 更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-02: HTTP Error 403: Forbidden",
-    "[2026-12-03 03:17:53] WARN 第 9 次未成功：更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-02: HTTP Error 403: Forbidden",
-    "[2026-12-03 03:17:53] ERROR 本次未发布，保留上一版：公开源数据未齐，已保留上一版：更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-02: HTTP Error 403: Forbidden"
+    "[2026-12-03 06:30:07] INFO 第 8/9 次尝试：补齐 2026-12-02 及之前的数据",
+    "[2026-12-03 06:31:07] INFO   stdout: 读取 2026-12-02 至 2026-12-02，共 1 个交易日",
+    "[2026-12-03 06:31:07] INFO   stderr: 更新失败：沪深份额尚未齐全：2026-12-02",
+    "[2026-12-03 06:31:07] WARN 第 8 次未成功：更新失败：沪深份额尚未齐全：2026-12-02",
+    "[2026-12-03 06:31:07] INFO 等待 300 秒后重试",
+    "[2026-12-03 06:36:07] INFO 第 9/9 次尝试：补齐 2026-12-02 及之前的数据",
+    "[2026-12-03 06:36:25] INFO   stdout: 读取 2026-12-02 至 2026-12-02，共 1 个交易日",
+    "[2026-12-03 06:36:25] INFO   stderr: 更新失败：沪深份额尚未齐全：2026-12-02",
+    "[2026-12-03 06:36:25] WARN 第 9 次未成功：更新失败：沪深份额尚未齐全：2026-12-02",
+    "[2026-12-03 06:36:25] ERROR 本次未发布，保留上一版：公开源数据未齐，已保留上一版：更新失败：沪深份额尚未齐全：2026-12-02"
   ]
 }
