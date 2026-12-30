@@ -1,16 +1,13 @@
 {
-  "checked_at": "2026-12-30T00:28:53+00:00",
-  "outcome": "failure",
+  "checked_at": "2026-12-30T00:31:57+00:00",
+  "outcome": "success",
   "log_tail": [
-    "[2026-12-30 08:23:08] INFO 第 8/9 次尝试：补齐 2026-12-29 及之前的数据",
-    "[2026-12-30 08:23:31] INFO   stdout: 读取 2026-12-29 至 2026-12-29，共 1 个交易日",
-    "[2026-12-30 08:23:31] INFO   stderr: 更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29: HTTP Error 403: Forbidden",
-    "[2026-12-30 08:23:31] WARN 第 8 次未成功：更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29: HTTP Error 403: Forbidden",
-    "[2026-12-30 08:23:31] INFO 等待 300 秒后重试",
-    "[2026-12-30 08:28:31] INFO 第 9/9 次尝试：补齐 2026-12-29 及之前的数据",
-    "[2026-12-30 08:28:52] INFO   stdout: 读取 2026-12-29 至 2026-12-29，共 1 个交易日",
-    "[2026-12-30 08:28:52] INFO   stderr: 更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29: HTTP Error 403: Forbidden",
-    "[2026-12-30 08:28:52] WARN 第 9 次未成功：更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29: HTTP Error 403: Forbidden",
-    "[2026-12-30 08:28:52] ERROR 本次未发布，保留上一版：公开源数据未齐，已保留上一版：更新失败：https://query.sse.com.cn/commonQuery.do?isPagination=false&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L&STAT_DATE=2026-12-29: HTTP Error 403: Forbidden"
+    "[2026-12-30 08:30:40] INFO 第 1/9 次尝试：补齐 2026-12-29 及之前的数据",
+    "[2026-12-30 08:31:57] INFO   stdout: 读取 2026-12-29 至 2026-12-29，共 1 个交易日",
+    "[2026-12-30 08:31:57] INFO   stdout: 核对 178 只ETF的同日单位净值",
+    "[2026-12-30 08:31:57] INFO   stdout: 已验证 539 个交易日，数据截至 2026-12-29",
+    "[2026-12-30 08:31:57] INFO 取数完成，用时 77.1 秒",
+    "[2026-12-30 08:31:57] INFO 快照校验通过：539 个交易日，最新 2026-12-29",
+    "[2026-12-30 08:31:57] INFO 已发布 public/api/history.json（137117 字节，539 个交易日，截至 2026-12-29）"
   ]
 }
